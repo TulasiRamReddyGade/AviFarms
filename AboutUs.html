@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About Us | Avi Farms Industrial Agricultural Systems</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#6e7a74",
+                        "on-tertiary-fixed-variant": "#5d4200",
+                        "on-surface-variant": "#3e4945",
+                        "inverse-on-surface": "#f3f0f0",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#82d6bb",
+                        "surface-dim": "#dcd9d9",
+                        "on-secondary-fixed-variant": "#00513f",
+                        "on-secondary-fixed": "#002118",
+                        "on-surface": "#1b1c1c",
+                        "secondary-fixed-dim": "#90d4bc",
+                        "primary-fixed": "#9ef3d7",
+                        "on-tertiary-container": "#ffedd0",
+                        "on-primary-container": "#b1ffe4",
+                        "inverse-primary": "#82d6bb",
+                        "surface-tint": "#016b55",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdea3",
+                        "surface": "#fcf9f8",
+                        "primary-container": "#1f7a63",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#6e4f00",
+                        "on-primary-fixed-variant": "#005140",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container": "#f0eded",
+                        "background": "#fcf9f8",
+                        "secondary-container": "#acf1d7",
+                        "on-primary-fixed": "#002018",
+                        "on-secondary-container": "#2b705c",
+                        "surface-bright": "#fcf9f8",
+                        "surface-container-high": "#eae7e7",
+                        "surface-variant": "#e4e2e1",
+                        "primary": "#00604c",
+                        "on-background": "#1b1c1c",
+                        "tertiary-container": "#8c6600",
+                        "surface-container-highest": "#e4e2e1",
+                        "inverse-surface": "#303030",
+                        "tertiary-fixed-dim": "#fdbc13",
+                        "outline-variant": "#bec9c3",
+                        "secondary-fixed": "#acf1d7",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#246956",
+                        "on-tertiary-fixed": "#261900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "display": ["Space Grotesk"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            background-color: rgba(228, 226, 225, 0.7);
+            /* surface_variant at 70% */
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #00604c 0%, #1f7a63 100%);
+        }
+
+        .spec-chip {
+            background-color: #acf1d7;
+            /* secondary_container */
+            color: #2b705c;
+            /* on_secondary_container */
+            border-radius: 0;
+            padding: 4px 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+    <!-- Top Navigation Bar -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm flex justify-between items-center px-8 py-4 max-w-full">
+        <div class="text-xl font-bold text-teal-900 uppercase tracking-widest font-display">
+            AVIFARMS INDIA PVT LTD
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+                href="/index.html">Home</a>
+            <a class="text-teal-800 border-b-2 border-teal-800 pb-1 font-['Space_Grotesk'] font-bold tracking-tight"
+                href="/AboutUs.html">About</a>
+            <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+                href="/services.html">Services</a>
+            <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+                href="/projects.html">Projects</a>
+            <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+                href="/ContactUs.html">Contact</a>
+        </div>
+        <div class="flex gap-4 items-center">
+            <button
+                class="hidden lg:block px-6 py-2 border border-primary text-primary font-bold hover:bg-primary hover:text-on-primary transition-all active:scale-95">Call
+                Now</button>
+            <button
+                class="px-6 py-2 bg-primary-container text-on-primary-container font-bold shadow-sm hover:opacity-90 transition-all active:scale-95">WhatsApp</button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="relative h-[614px] flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-primary/40 mix-blend-multiply z-10"></div>
+            <div class="w-full h-full bg-cover bg-center"
+                data-alt="A sprawling, high-end industrial poultry facility interior showcasing massive scale and architectural cleanliness. Rows of modern environmental control systems and ventilation fans line the walls of a pristine white-walled structure. The lighting is crisp and even, reflecting off the metallic surfaces to create a professional, stewardship-focused atmosphere. The overall mood is authoritative, modern, and grounded in industrial excellence."
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCpryT_oD6NPmaR1dIPzNtwzskAdPuaNiBz68OlWpmrutARo_xnnslwVQ76EK7iG3IJGsnLDGAVn5t7yeEYDsGBAv0crGYqSXbyBy7zvKjuWZ1m38NnUB7IN1IcYRYXryME3EoB5MPZWJQK9zKbk-eMqqGlGx1G8hP2EQirTDVFd0G59D1XPjeztxS4dDeZDLOK2xlsI0lHyjuYEF-m1TSRtx3keO-2YMxGnZJH5KkUwI9q5c9zQYaQcQ')">
+            </div>
+        </div>
+        <div class="relative z-20 max-w-screen-2xl mx-auto px-8 w-full">
+            <div class="max-w-2xl">
+                <h1 class="text-display-lg text-white font-bold leading-tight mb-6">Our Story &amp; Mission</h1>
+                <p class="text-xl text-white/90 font-light max-w-xl">
+                    Building the future of sustainable poultry farming through Avi Farms.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- Section 1: Our Journey (Asymmetric Layout) -->
+    <section class="py-24 bg-surface px-8">
+        <div class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+            <div class="md:col-span-7">
+                <span class="spec-chip mb-8 inline-block">EST. 1984</span>
+                <h2 class="text-4xl font-bold text-primary mb-8 max-w-lg">From Traditional Roots to Industrial
+                    Excellence</h2>
+                <div class="space-y-6 text-on-surface-variant text-lg leading-relaxed">
+                    <p>
+                        Avi Farms began as a small family operation focused on local livestock management. As the
+                        global demand for food security accelerated, we recognized the urgent need for a
+                        transition—moving from labor-intensive traditional methods to precision-engineered industrial
+                        systems.
+                    </p>
+                    <p>
+                        Our journey has been defined by the relentless pursuit of "Avi Farms." We believe
+                        that scale shouldn't come at the cost of sustainability. By integrating advanced environmental
+                        controls (EC) and structural integrity into every project, we've redefined the standards for
+                        modern agriculture.
+                    </p>
+                </div>
+            </div>
+            <div class="md:col-span-5 relative">
+                <div class="aspect-[4/5] bg-surface-container-low shadow-2xl relative overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        data-alt="A professional portrait of an agricultural engineer examining blueprints on a high-tech tablet inside a modern poultry facility. The background shows a soft-focus view of metallic ventilation systems and structural beams. The engineer wears a dark green branded jacket, looking confident and focused. The lighting is editorial and clean, emphasizing technical expertise and the 'Stewardship' theme."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6a8K3ZXllAXRalVjOqazCoXsL2Zisw4ofIXKV1zE9E086KotexV8IF3hyWhA2YHEwCJDlFveE1v54si2LoO8-n2c65MD_vdiC-dwuXKgWSyzww1xhi8sS-1L3kTV1kDOTEe4tkPqhSebRef9hMTboNhHpBrSyC6fpM4kM0AaCXAFXW8ZTY6Sr2H45vc7qZ_pxEgn7akjR6ij4U8qjhYF7Pz9p5lsdKsuEggGes5vjtnSDgXGpiLRsiA" />
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-tertiary-fixed-dim p-8 hidden md:block">
+                    <p class="text-on-tertiary-fixed font-bold text-4xl font-headline">40+</p>
+                    <p class="text-on-tertiary-fixed-variant text-sm font-medium uppercase tracking-widest">Years of
+                        Progress</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section 2: Our Values (Tonal Layering Grid) -->
+    <section class="py-24 bg-surface-container-low px-8">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold text-on-surface mb-4">Core Values</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Value Card 1 -->
+                <div class="bg-surface-container-lowest p-12 transition-all hover:translate-y-[-8px] duration-300">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-6" data-icon="eco">eco</span>
+                    <h3 class="text-2xl font-bold mb-4">Sustainability</h3>
+                    <p class="text-on-surface-variant leading-relaxed">
+                        We design systems that minimize waste and maximize efficiency, ensuring the land and local
+                        ecosystems are preserved for future generations of farmers.
+                    </p>
+                </div>
+                <!-- Value Card 2 -->
+                <div class="bg-surface-container-lowest p-12 transition-all hover:translate-y-[-8px] duration-300">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-6"
+                        data-icon="precision_manufacturing">precision_manufacturing</span>
+                    <h3 class="text-2xl font-bold mb-4">Innovation</h3>
+                    <p class="text-on-surface-variant leading-relaxed">
+                        From automated climate control to bio-security airlocks, we integrate the world's most advanced
+                        technology into the heart of agricultural infrastructure.
+                    </p>
+                </div>
+                <!-- Value Card 3 -->
+                <div class="bg-surface-container-lowest p-12 transition-all hover:translate-y-[-8px] duration-300">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-6"
+                        data-icon="verified">verified</span>
+                    <h3 class="text-2xl font-bold mb-4">Reliability</h3>
+                    <p class="text-on-surface-variant leading-relaxed">
+                        Our structures are built to withstand the harshest environments. We offer a commitment to uptime
+                        and resilience that the industry depends on.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section 3: The Leadership Team -->
+    <section class="py-24 bg-surface px-8">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+                <div class="max-w-xl">
+                    <h2 class="text-4xl font-bold text-primary mb-4">The Leadership Team</h2>
+                    <p class="text-on-surface-variant text-lg">Guided by a diverse team of structural engineers,
+                        agricultural scientists, and sustainability experts.</p>
+                </div>
+                <button
+                    class="text-primary font-bold text-lg border-b-2 border-primary pb-1 hover:text-primary-container transition-all">Join
+                    the Team</button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+                <!-- Leader 1 -->
+                <div>
+                    <div class="bg-surface-dim aspect-square mb-6">
+                        <img class="w-full h-full object-cover"
+                            data-alt="A high-quality professional headshot of a male CEO in his 50s. He wears a tailored navy blazer over a clean white shirt, looking warm yet authoritative. The background is a blurred architectural space with light green accents, following the 'Avi Farms' aesthetic. Soft, directional studio lighting highlights his features with professional clarity."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3TYU-Otq_hli8qjHrcRMBLGpFRI1oy04B7mkw4RN97JEHyIrIxcp4Q1JBCjcB-n_kBkZeeWWQ3aTE3MK_yh5eVXJBNe09MJmuQfywGPp_l2CLLQyNDc0YZsS2gDmWUkFZShV_7cs24SFo2rAzyDql9NwjcOW3bzJ8959hC1mLm_36GO4PRhcNA_4BESFutxIi92dkWKRJoL--LyYArfZ3ZOkn59Zr8OqxLl0WZc3goTcXNC3op5Z8Bg" />
+                    </div>
+                    <h4 class="text-xl font-bold">Arthur Vance</h4>
+                    <p class="text-on-surface-variant text-sm font-medium">Chief Executive Officer</p>
+                </div>
+                <!-- Leader 2 -->
+                <div>
+                    <div class="bg-surface-dim aspect-square mb-6">
+                        <img class="w-full h-full object-cover"
+                            data-alt="A professional headshot of a female Chief Technology Officer in her late 30s. She has a confident smile and wears professional business attire. The image has a clean, airy feel with a neutral background that complements a light-mode UI. The lighting is bright and modern, conveying technical intelligence and innovative spirit."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBihvmaIB-Hrn4y6y1Ql80LeFbMme_1-lNy5vmEZGQhLo-Ptg55AirNWIn_WHC5WUTCMRyJZjaFLctan5sPH1pgUq17Cp5Z399_b_d4zzIscDRAW1TbPA_5w-51lmoPuhEEirCGnXiMfAof032hyqZeK-prFmaWFKI1pZ_S9FMXiopS_EQR7eTDBfJSuBD2gEfOLsWAgZkPaRJopWW5XouTfO0MaP95TVpiok-j8NqDDlcyTkP3ByXzww" />
+                    </div>
+                    <h4 class="text-xl font-bold">Sarah Chen</h4>
+                    <p class="text-on-surface-variant text-sm font-medium">Chief Technology Officer</p>
+                </div>
+                <!-- Leader 3 -->
+                <div>
+                    <div class="bg-surface-dim aspect-square mb-6">
+                        <img class="w-full h-full object-cover"
+                            data-alt="A professional headshot of a male Head of Sustainability in a modern, casual-professional style. He is looking directly at the camera with a friendly and trustworthy expression. The color palette is earthy and grounded, featuring forest green and soft cream tones. The background is slightly blurred showing some indoor plants and architectural details."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOSt7GJTHIEguNjmFSKxVSYahnxpLaKf3TxiRnQ4j5_Nw2paFi1ULMIDvAayD6ftjV5aDSdYvupH_03j68tsT9DVHoVFrE2cX5cqyUF6vgfNP0FWf1CDZZr1QM_5-WhcyBuc6aon6DGYKcgyItp4NwVnWNa5DNtnZrD-U669NCl31PyOv7mKRUMXWV40zgEKuDMTkWdhTKxGtQfUH-Cus_vGLk1eDd2EukFxlhSyQh3sGa8EcJuF3kvg" />
+                    </div>
+                    <h4 class="text-xl font-bold">Marcus Thorne</h4>
+                    <p class="text-on-surface-variant text-sm font-medium">VP of Sustainability</p>
+                </div>
+                <!-- Leader 4 -->
+                <div>
+                    <div class="bg-surface-dim aspect-square mb-6">
+                        <img class="w-full h-full object-cover"
+                            data-alt="A professional headshot of a female Director of Operations with a focused and capable demeanor. She wears a professional charcoal grey suit. The image is set in a high-key environment with crisp, clear lighting. The aesthetic is clean and industrial, reflecting operational precision and leadership."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDui_LeOa7UPxLpUuk1GVXvzfmpHd2KoFmoWx_U4CZ-qFyJx3JxWvNNkb9BKVOnclybS493q_eHLqF90l5AFwnmT4F8TRoWLkA-wLUAgOVVR7NkXl_O9CTdR3FPL9dXO020FWcjawiVGBoEMBR1ckHUCXozTPTGOPKTMOzLH8wXRney3ii2J_elaFyMMKrSQE1SGYw2co4R28dJC8COYDLAQMo_Hvfe98PjGz0FD-XYYS0-8Ki8VQoGyA" />
+                    </div>
+                    <h4 class="text-xl font-bold">Elena Rodriguez</h4>
+                    <p class="text-on-surface-variant text-sm font-medium">Director of Operations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section 4: Why We Do It (Emotional Connection) -->
+    <section class="relative py-32 bg-primary text-on-primary overflow-hidden">
+        <div class="absolute top-0 right-0 opacity-10 pointer-events-none">
+            <span class="material-symbols-outlined text-[400px]" data-icon="grain">grain</span>
+        </div>
+        <div class="max-w-4xl mx-auto text-center px-8 relative z-10">
+            <h2 class="text-5xl font-bold mb-10 leading-tight">Empowering Rural Communities, Securing Global Food
+                Future.</h2>
+            <p class="text-xl text-primary-fixed font-light leading-relaxed mb-12">
+                Food security is the cornerstone of a stable society. We don't just build barns; we build the
+                infrastructure of resilience. By empowering local farmers with industrial-grade efficiency, we create
+                jobs, stabilize supply chains, and ensure that every family has access to responsibly raised nutrition.
+            </p>
+            <div class="flex justify-center gap-6">
+                <button
+                    class="bg-tertiary-fixed-dim text-on-tertiary-fixed px-10 py-4 font-bold hover:opacity-90 transition-all">Read
+                    Our Impact Report</button>
+            </div>
+        </div>
+    </section>
+    <!-- Section 5: Our Certificates (Clean Logo Bar) -->
+    <section class="py-20 bg-surface px-8 border-y border-outline-variant/10">
+        <div class="max-w-screen-2xl mx-auto">
+            <p class="text-center text-on-surface-variant font-bold text-sm tracking-[0.2em] uppercase mb-12">Certified
+                Standards &amp; Partners</p>
+            <div
+                class="flex flex-wrap justify-center items-center gap-16 opacity-60 hover:opacity-100 transition-opacity duration-500">
+                <div
+                    class="h-12 w-32 bg-outline-variant/20 flex items-center justify-center font-headline font-bold text-on-surface-variant italic">
+                    ISO 9001</div>
+                <div
+                    class="h-12 w-32 bg-outline-variant/20 flex items-center justify-center font-headline font-bold text-on-surface-variant italic">
+                    GLOBALG.A.P.</div>
+                <div
+                    class="h-12 w-32 bg-outline-variant/20 flex items-center justify-center font-headline font-bold text-on-surface-variant italic">
+                    AGRI-TEK</div>
+                <div
+                    class="h-12 w-32 bg-outline-variant/20 flex items-center justify-center font-headline font-bold text-on-surface-variant italic">
+                    ECO-CERT</div>
+                <div
+                    class="h-12 w-32 bg-outline-variant/20 flex items-center justify-center font-headline font-bold text-on-surface-variant italic">
+                    SAFETY-S1</div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-zinc-100 border-t border-zinc-200">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto">
+            <div class="md:col-span-1">
+                <div class="text-2xl font-black text-teal-900 mb-4 font-display uppercase tracking-widest">
+                    Avi Farms
+                </div>
+                <p class="text-zinc-500 text-sm leading-relaxed mb-6 font-body">
+                    Pioneers in high-end agricultural construction and environmental control systems across South India.
+                </p>
+                <div class="flex gap-4">
+                    <a class="w-8 h-8 bg-zinc-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">social_leaderboard</span>
+                    </a>
+                    <a class="w-8 h-8 bg-zinc-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">chat</span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-teal-900 mb-6 uppercase text-sm tracking-widest">Quick Links</h4>
+                <ul class="space-y-3 text-sm font-body">
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/index.html">Home</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/AboutUs.html">About Us</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/projects.html">Projects</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/ContactUs.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-teal-900 mb-6 uppercase text-sm tracking-widest">Services</h4>
+                <ul class="space-y-3 text-sm font-body">
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/services.html#FarmConstruction">Farm Construction</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/services.html#ChicksProvision">Chicks Provision</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/services.html#Feed&MedicinesSupply">Feed & Medicines Supply</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/services.html#Buy-BackProgram">Buy-Back Program</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-teal-900 mb-6 uppercase text-sm tracking-widest">Contact Info</h4>
+                <ul class="space-y-4 text-sm font-body">
+                    <li class="flex gap-3">
+                        <span class="material-symbols-outlined text-primary text-lg">call</span>
+                        <span class="text-zinc-500">+91 98765 43210</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="material-symbols-outlined text-primary text-lg">chat</span>
+                        <span class="text-zinc-500">WhatsApp Support</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="material-symbols-outlined text-primary text-lg">location_on</span>
+                        <span class="text-zinc-500">Main Road, Kakinada,<br>Andhra Pradesh</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="bg-zinc-200 py-6 px-12">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-zinc-500 text-xs font-body">© 2026 Avi Farms. All Rights Reserved.</p>
+                <div class="flex gap-8">
+                    <a class="text-zinc-500 text-xs hover:text-teal-900" href="#">Privacy Policy</a>
+                    <a class="text-zinc-500 text-xs hover:text-teal-900" href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Simple parallax or intersection observer for cards
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>

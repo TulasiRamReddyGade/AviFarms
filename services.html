@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Avi Farms Agricultural | Agri-Ecosystem Services</title>
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Google Fonts: Space Grotesk & Work Sans -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Work+Sans:ital,wght@0,300..900;1,300..900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#ffdea3",
+                        "surface-container-highest": "#e4e2e1",
+                        "on-tertiary-fixed-variant": "#5d4200",
+                        "surface-container": "#f0eded",
+                        "on-primary-fixed": "#002018",
+                        "secondary": "#246956",
+                        "primary-container": "#1f7a63",
+                        "surface-container-low": "#f6f3f2",
+                        "on-primary-fixed-variant": "#005140",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#3e4945",
+                        "tertiary-container": "#8c6600",
+                        "tertiary": "#6e4f00",
+                        "primary-fixed-dim": "#82d6bb",
+                        "on-secondary-container": "#2b705c",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#90d4bc",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#303030",
+                        "surface-bright": "#fcf9f8",
+                        "on-tertiary-container": "#ffedd0",
+                        "on-secondary-fixed-variant": "#00513f",
+                        "inverse-on-surface": "#f3f0f0",
+                        "on-secondary-fixed": "#002118",
+                        "on-background": "#1b1c1c",
+                        "primary-fixed": "#9ef3d7",
+                        "surface-variant": "#e4e2e1",
+                        "on-primary-container": "#b1ffe4",
+                        "surface-container-high": "#eae7e7",
+                        "secondary-container": "#acf1d7",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1b1c1c",
+                        "surface-dim": "#dcd9d9",
+                        "outline": "#6e7a74",
+                        "secondary-fixed": "#acf1d7",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#fdbc13",
+                        "primary": "#00604c",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#261900",
+                        "outline-variant": "#bec9c3",
+                        "surface": "#fcf9f8",
+                        "surface-tint": "#016b55",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#82d6bb",
+                        "error-container": "#ffdad6",
+                        "background": "#fcf9f8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Work Sans", "sans-serif"],
+                        "label": ["Work Sans", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+
+        .spec-chip {
+            background-color: #acf1d7;
+            color: #2b705c;
+            padding: 4px 12px;
+            font-family: 'Work Sans', sans-serif;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            border-radius: 0;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm flex justify-between items-center px-8 py-4 max-w-full">
+        <div class="text-xl font-bold text-teal-900 uppercase tracking-widest font-display">
+            AVIFARMS INDIA PVT LTD
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+                href="/index.html">Home</a>
+            <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+                href="/AboutUs.html">About</a>
+            <a class="text-teal-800 border-b-2 border-teal-800 pb-1 font-['Space_Grotesk'] font-bold tracking-tight"
+                href="/services.html">Services</a>
+            <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+                href="/projects.html">Projects</a>
+            <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+                href="/ContactUs.html">Contact</a>
+        </div>
+        <div class="flex gap-4 items-center">
+            <button
+                class="hidden lg:block px-6 py-2 border border-primary text-primary font-bold hover:bg-primary hover:text-on-primary transition-all active:scale-95">Call
+                Now</button>
+            <button
+                class="px-6 py-2 bg-primary-container text-on-primary-container font-bold shadow-sm hover:opacity-90 transition-all active:scale-95">WhatsApp</button>
+        </div>
+    </nav>
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative h-[80vh] flex items-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img alt="High-tech poultry farm interior" class="w-full h-full object-cover grayscale-[30%]"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCaD8WMmtGSxOzX2TwU6ouGa8dYJiI-AOpXyRsFH8LCQauoErEl1IamNd-ZVAQXiXfryRFL_KFeY0ykHs-yV6Sw1XRjUdficmo_mvEiybiKyz80zGkf6VUH27jKcMPTMeq3s8rOvQ3v92HWyfEPKFQzptb7HB9Flu9nrkg4YM8DJLgRp2IzsDJdCAk2NrpcLSIMTju3LoGS3lY-UCJRBKJKD_Xh_hD43qjEeyHEQcVyblGuS8Y0RIJ1g" />
+                <div class="absolute inset-0 bg-gradient-to-br from-primary/80 to-primary-container/40"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-8">
+                <h1 class="font-display text-5xl md:text-7xl font-bold text-on-primary max-w-3xl leading-tight">
+                    The End-to-End Farming Ecosystem.
+                </h1>
+                <p class="mt-6 font-body text-xl text-on-primary/90 max-w-xl leading-relaxed">
+                    From ground-breaking construction to market-ready yields, we partner with you at every stage of the
+                    agricultural journey.
+                </p>
+                <div class="mt-10 flex gap-6">
+                    <button
+                        class="bg-tertiary-fixed-dim text-on-tertiary-fixed px-8 py-4 rounded font-headline font-bold uppercase tracking-widest hover:scale-105 transition-transform">Get
+                        Started</button>
+                    <button
+                        class="border-2 border-on-primary text-on-primary px-8 py-4 rounded font-headline font-bold uppercase tracking-widest hover:bg-on-primary/10 transition-colors">Our
+                        Process</button>
+                </div>
+            </div>
+        </section>
+        <!-- Core Service Pillars -->
+        <div class="bg-surface">
+            <!-- 1. Farm Construction -->
+            <section class="grid grid-cols-1 md:grid-cols-2 py-24" id="FarmConstruction">
+                <div class="flex flex-col justify-center p-12 lg:p-24 bg-surface-container">
+                    <span class="spec-chip w-fit mb-6">Service 01</span>
+                    <h2 class="font-display text-4xl lg:text-5xl font-bold text-on-surface mb-8">Farm Construction</h2>
+                    <p class="font-body text-lg text-on-surface-variant leading-relaxed mb-8">
+                        Avi Farms is at our core. We design and build high-performance agricultural
+                        structures that balance engineering precision with environmental control.
+                    </p>
+                    <ul class="space-y-4 mb-12">
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">architecture</span>
+                            <span class="font-body text-on-surface">Custom Engineered Poultry Sheds</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">air</span>
+                            <span class="font-body text-on-surface">Advanced EC Ventilation Systems</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">foundation</span>
+                            <span class="font-body text-on-surface">Superior Structural Integrity &amp;
+                                Insulation</span>
+                        </li>
+                    </ul>
+                    <button
+                        class="text-primary font-bold underline underline-offset-[10px] uppercase font-headline tracking-widest hover:text-primary-container transition-colors w-fit">View
+                        Engineering Specs</button>
+                </div>
+                <div class="relative overflow-hidden group">
+                    <img alt="Poultry house construction details"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCaD8WMmtGSxOzX2TwU6ouGa8dYJiI-AOpXyRsFH8LCQauoErEl1IamNd-ZVAQXiXfryRFL_KFeY0ykHs-yV6Sw1XRjUdficmo_mvEiybiKyz80zGkf6VUH27jKcMPTMeq3s8rOvQ3v92HWyfEPKFQzptb7HB9Flu9nrkg4YM8DJLgRp2IzsDJdCAk2NrpcLSIMTju3LoGS3lY-UCJRBKJKD_Xh_hD43qjEeyHEQcVyblGuS8Y0RIJ1g" />
+                </div>
+            </section>
+            <!-- 2. Chicks Provision -->
+            <section class="grid grid-cols-1 md:grid-cols-2 py-24" id="ChicksProvision">
+                <div class="relative overflow-hidden group order-2 md:order-1">
+                    <img alt="Fluffy yellow chicks in climate controlled environment"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVZYmGU7IcIxj2gpNL0mTeMWxgX4jN2fm2F0vBSxLHAgDSUF7_zRJV9yfPsYU-PLHXj_8HZf5_w64Z6wp0gTEh9bA2t2JMg6nMq1HZSA1j3mWxeTe65SWkpqNgnU3CoCIVjeSUzX1ITPl-pMADO1M45aFINih6wlSYfZvZzn2Jx1TWtvE7PCbUfMsb6F2jyd9sf58HLqGld7cwh0TuWtHeoCdOzSfh33JyqbdbfiQBrlcUjVXTP6o7DA" />
+                </div>
+                <div class="flex flex-col justify-center p-12 lg:p-24 bg-surface-container-low order-1 md:order-2">
+                    <span class="spec-chip w-fit mb-6">Service 02</span>
+                    <h2 class="font-display text-4xl lg:text-5xl font-bold text-on-surface mb-8">Chicks Provision</h2>
+                    <p class="font-body text-lg text-on-surface-variant leading-relaxed mb-8">
+                        Bio-Security &amp; Quality starting from Day 1. We provide premium-breed day-old chicks that are
+                        genetically optimized for growth and health resilience.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-12">
+                        <div class="p-6 bg-surface-container-lowest border-b-2 border-outline-variant/20">
+                            <h4 class="font-headline font-bold text-primary mb-2">Premium Breed</h4>
+                            <p class="text-sm">Selected for high FCR and rapid growth.</p>
+                        </div>
+                        <div class="p-6 bg-surface-container-lowest border-b-2 border-outline-variant/20">
+                            <h4 class="font-headline font-bold text-primary mb-2">Health First</h4>
+                            <p class="text-sm">Full vaccination and certification.</p>
+                        </div>
+                    </div>
+                    <button
+                        class="text-primary font-bold underline underline-offset-[10px] uppercase font-headline tracking-widest hover:text-primary-container transition-colors w-fit">Download
+                        Brooding Guide</button>
+                </div>
+            </section>
+            <!-- 3. Feed & Medicines Supply -->
+            <section class="grid grid-cols-1 md:grid-cols-2 py-24" id="Feed&MedicinesSupply">
+                <div class="flex flex-col justify-center p-12 lg:p-24 bg-surface-container-high">
+                    <span class="spec-chip w-fit mb-6">Service 03</span>
+                    <h2 class="font-display text-4xl lg:text-5xl font-bold text-on-surface mb-8">Feed &amp; Medicines
+                    </h2>
+                    <p class="font-body text-lg text-on-surface-variant leading-relaxed mb-8">
+                        Nutritional Precision is non-negotiable. Our integrated supply chain ensures your birds receive
+                        scientifically formulated feed and essential veterinary support.
+                    </p>
+                    <div class="space-y-6 mb-12">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary text-on-primary">
+                                <span class="material-symbols-outlined">biotech</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold font-headline">Nutrient Density</h4>
+                                <p class="text-on-surface-variant text-sm">Optimized protein and mineral ratios.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary text-on-primary">
+                                <span class="material-symbols-outlined">medical_services</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold font-headline">Vet-Approved Meds</h4>
+                                <p class="text-on-surface-variant text-sm">Targeted health support and vitamins.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button
+                        class="text-primary font-bold underline underline-offset-[10px] uppercase font-headline tracking-widest hover:text-primary-container transition-colors w-fit">Order
+                        Supplies</button>
+                </div>
+                <div class="relative overflow-hidden group">
+                    <img alt="Warehouse with organized bags of agricultural feed"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcasY7wy5eGjywQheCBT8q08CtjdV--hKlkL26XeAYB2V1_XVkdYXPtDZdZ118PevwTofNIvX2IfqZ34-OEcKe9Pk7yV4y6PpzGvfbmd9NJ4EhWFSvPshuKU3qR44yC-LQ2LD4YQr5xJM5yvX0N_7MLMQVFi9AOv6qllovhx3Oaa0MeFqUXxFIUQrjHSnrN23__XETg53EX0rivVEEwogMNJ6QDSW5WviKHf2NzTLWux1KYSOj1m4FNg" />
+                </div>
+            </section>
+            <!-- 4. Buy-Back Program -->
+            <section class="grid grid-cols-1 md:grid-cols-2 py-24" id="Buy-BackProgram">
+                <div class="relative overflow-hidden group order-2 md:order-1">
+                    <img alt="Farmer and consultant reviewing data in a poultry house"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAT6Pfo-9B3Qfn6JyJYPwaZxnWEll_4JvaPmC0eWWv7oSp10g5jz91hJRRMHy_jtDEFj4jBkUIvAq75cW8fgKkQLm1soawIwsaBDgYZhMA61shL4Mh1QRtdMrvcPbN9s-RxvTYof82gLk41F3yr-ei9_NXH8z_b62ObAoiaEriNZNoq-eF7QPaVrAUuduUJcOM_To7Z1s-qM6hmL1vwmsMFXkXA554_ShZBzuEhozeEdgjjoN61vucHw" />
+                </div>
+                <div class="flex flex-col justify-center p-12 lg:p-24 bg-surface order-1 md:order-2">
+                    <span class="spec-chip w-fit mb-6">Service 04</span>
+                    <h2 class="font-display text-4xl lg:text-5xl font-bold text-on-surface mb-8">Buy-Back Program</h2>
+                    <p class="font-body text-lg text-on-surface-variant leading-relaxed mb-8">
+                        Guaranteed Partnerships for market security. We eliminate the risk of price volatility by
+                        offering fair, transparent buy-back models for your harvest.
+                    </p>
+                    <div class="p-8 border-l-4 border-tertiary-fixed-dim bg-surface-container-low mb-12">
+                        <blockquote class="font-headline italic text-2xl text-on-surface leading-tight">
+                            "The Avi Farms model allowed us to focus on farming while they handled the market risk.
+                            It's a true partnership."
+                        </blockquote>
+                        <cite class="block mt-4 font-body font-bold text-on-surface-variant">— James M., Commercial
+                            Farmer</cite>
+                    </div>
+                    <button
+                        class="text-primary font-bold underline underline-offset-[10px] uppercase font-headline tracking-widest hover:text-primary-container transition-colors w-fit">Explore
+                        Pricing Models</button>
+                </div>
+            </section>
+        </div>
+        <!-- The Avi Farms Advantage (Synergy) -->
+        <section class="py-24 px-8 bg-surface-dim">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-20">
+                    <h2 class="font-display text-4xl md:text-6xl font-bold text-on-surface">The Avi Farms Advantage
+                    </h2>
+                    <p class="mt-6 font-body text-lg text-on-surface-variant max-w-2xl mx-auto">
+                        How our integrated ecosystem creates superior yields and operational peace of mind.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div
+                        class="p-8 bg-surface-container-lowest shadow-[0px_20px_40px_rgba(0,32,24,0.06)] relative overflow-hidden group">
+                        <div
+                            class="absolute top-0 right-0 w-32 h-32 bg-primary/5 -translate-y-16 translate-x-16 rounded-full group-hover:scale-150 transition-transform duration-700">
+                        </div>
+                        <span class="material-symbols-outlined text-4xl text-primary mb-6">dynamic_feed</span>
+                        <h3 class="font-headline text-2xl font-bold mb-4">Structural Health</h3>
+                        <p class="font-body text-on-surface-variant">Our EC sheds ensure consistent temperature,
+                            reducing bird stress and optimizing nutrient absorption from our premium feed.</p>
+                    </div>
+                    <div
+                        class="p-8 bg-surface-container-lowest shadow-[0px_20px_40px_rgba(0,32,24,0.06)] relative overflow-hidden group">
+                        <div
+                            class="absolute top-0 right-0 w-32 h-32 bg-tertiary/5 -translate-y-16 translate-x-16 rounded-full group-hover:scale-150 transition-transform duration-700">
+                        </div>
+                        <span class="material-symbols-outlined text-4xl text-tertiary mb-6">shield_with_heart</span>
+                        <h3 class="font-headline text-2xl font-bold mb-4">Bio-Synergy</h3>
+                        <p class="font-body text-on-surface-variant">Certified chicks paired with our specialized
+                            medicines create an immune baseline that maximizes flock survival rates.</p>
+                    </div>
+                    <div
+                        class="p-8 bg-surface-container-lowest shadow-[0px_20px_40px_rgba(0,32,24,0.06)] relative overflow-hidden group">
+                        <div
+                            class="absolute top-0 right-0 w-32 h-32 bg-primary-container/5 -translate-y-16 translate-x-16 rounded-full group-hover:scale-150 transition-transform duration-700">
+                        </div>
+                        <span class="material-symbols-outlined text-4xl text-secondary mb-6">trending_up</span>
+                        <h3 class="font-headline text-2xl font-bold mb-4">Financial Flow</h3>
+                        <p class="font-body text-on-surface-variant">The Buy-Back program provides the liquidity farmers
+                            need to reinvest in the latest Avi Farmsconstruction upgrades.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Call to Action -->
+        <section class="relative py-24 bg-primary text-on-primary text-center overflow-hidden">
+            <div class="relative z-10 px-8 max-w-4xl mx-auto">
+                <h2 class="font-display text-4xl md:text-6xl font-bold mb-8">Ready to Scale Your Poultry Operations?
+                </h2>
+                <p class="font-body text-xl text-on-primary/80 mb-12 leading-relaxed">
+                    Join hundreds of successful farmers who have transformed their yield through our professional
+                    agricultural stewardship.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                    <button
+                        class="bg-tertiary-fixed-dim text-on-tertiary-fixed px-10 py-5 rounded-lg font-headline font-extrabold uppercase tracking-widest text-lg shadow-xl active:scale-95 transition-all">Consult
+                        Our Engineers</button>
+                    <button
+                        class="bg-on-primary text-primary px-10 py-5 rounded-lg font-headline font-extrabold uppercase tracking-widest text-lg shadow-xl active:scale-95 transition-all">Request
+                        a Quote</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-zinc-100 border-t border-zinc-200">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto">
+            <div class="md:col-span-1">
+                <div class="text-2xl font-black text-teal-900 mb-4 font-display uppercase tracking-widest">
+                    Avi Farms
+                </div>
+                <p class="text-zinc-500 text-sm leading-relaxed mb-6 font-body">
+                    Pioneers in high-end agricultural construction and environmental control systems across South India.
+                </p>
+                <div class="flex gap-4">
+                    <a class="w-8 h-8 bg-zinc-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">social_leaderboard</span>
+                    </a>
+                    <a class="w-8 h-8 bg-zinc-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">chat</span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-teal-900 mb-6 uppercase text-sm tracking-widest">Quick Links</h4>
+                <ul class="space-y-3 text-sm font-body">
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/index.html">Home</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/AboutUs.html">About Us</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/projects.html">Projects</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/ContactUs.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-teal-900 mb-6 uppercase text-sm tracking-widest">Services</h4>
+                <ul class="space-y-3 text-sm font-body">
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/services.html#FarmConstruction">Farm Construction</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/services.html#ChicksProvision">Chicks Provision</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/services.html#Feed&MedicinesSupply">Feed & Medicines Supply</a></li>
+                    <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+                            href="/services.html#Buy-BackProgram">Buy-Back Program</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-teal-900 mb-6 uppercase text-sm tracking-widest">Contact Info</h4>
+                <ul class="space-y-4 text-sm font-body">
+                    <li class="flex gap-3">
+                        <span class="material-symbols-outlined text-primary text-lg">call</span>
+                        <span class="text-zinc-500">+91 98765 43210</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="material-symbols-outlined text-primary text-lg">chat</span>
+                        <span class="text-zinc-500">WhatsApp Support</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="material-symbols-outlined text-primary text-lg">location_on</span>
+                        <span class="text-zinc-500">Main Road, Kakinada,<br>Andhra Pradesh</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="bg-zinc-200 py-6 px-12">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-zinc-500 text-xs font-body">© 2026 Avi Farms. All Rights Reserved.</p>
+                <div class="flex gap-8">
+                    <a class="text-zinc-500 text-xs hover:text-teal-900" href="#">Privacy Policy</a>
+                    <a class="text-zinc-500 text-xs hover:text-teal-900" href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>

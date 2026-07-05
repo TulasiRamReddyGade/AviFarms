@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Our Projects | AVIFARMS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container": "#f0eded",
+            "surface-bright": "#fcf9f8",
+            "on-primary-container": "#b1ffe4",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#6e4f00",
+            "on-primary": "#ffffff",
+            "tertiary-container": "#8c6600",
+            "outline-variant": "#bec9c3",
+            "on-background": "#1b1c1c",
+            "on-surface": "#1b1c1c",
+            "secondary-fixed-dim": "#90d4bc",
+            "background": "#fcf9f8",
+            "surface-variant": "#e4e2e1",
+            "on-tertiary-fixed-variant": "#5d4200",
+            "surface-dim": "#dcd9d9",
+            "inverse-on-surface": "#f3f0f0",
+            "secondary-fixed": "#acf1d7",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#00513f",
+            "on-tertiary-container": "#ffedd0",
+            "tertiary-fixed": "#ffdea3",
+            "on-surface-variant": "#3e4945",
+            "secondary": "#246956",
+            "inverse-surface": "#303030",
+            "inverse-primary": "#82d6bb",
+            "surface-tint": "#016b55",
+            "surface-container-highest": "#e4e2e1",
+            "primary": "#00604c",
+            "tertiary-fixed-dim": "#fdbc13",
+            "outline": "#6e7a74",
+            "primary-fixed-dim": "#82d6bb",
+            "primary-fixed": "#9ef3d7",
+            "surface-container-lowest": "#ffffff",
+            "surface": "#fcf9f8",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed": "#002018",
+            "surface-container-high": "#eae7e7",
+            "on-primary-fixed-variant": "#005140",
+            "error": "#ba1a1a",
+            "surface-container-low": "#f6f3f2",
+            "on-secondary-fixed": "#002118",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed": "#261900",
+            "on-secondary-container": "#2b705c",
+            "secondary-container": "#acf1d7",
+            "primary-container": "#1f7a63"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "fontFamily": {
+            "headline": ["Space Grotesk"],
+            "display": ["Space Grotesk"],
+            "body": ["Work Sans"],
+            "label": ["Work Sans"]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    body {
+      font-family: 'Work Sans', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    .font-headline {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(20px);
+    }
+  </style>
+</head>
+
+<body class="bg-background text-on-background">
+  <!-- Top Navigation Shell -->
+  <header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm">
+    <nav
+      class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm flex justify-between items-center px-8 py-4 max-w-full">
+      <div class="text-xl font-bold text-teal-900 uppercase tracking-widest font-display">
+        AVIFARMS INDIA PVT LTD
+      </div>
+      <div class="hidden md:flex gap-8 items-center">
+        <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+          href="/index.html">Home</a>
+        <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+          href="/AboutUs.html">About</a>
+        <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+          href="/services.html">Services</a>
+        <a class="text-teal-800 border-b-2 border-teal-800 pb-1 font-['Space_Grotesk'] font-bold tracking-tight"
+          href="/projects.html">Projects</a>
+        <a class="text-zinc-600 font-medium hover:text-teal-700 transition-colors duration-300"
+          href="/ContactUs.html">Contact</a>
+      </div>
+      <div class="flex gap-4 items-center">
+        <button
+          class="hidden lg:block px-6 py-2 border border-primary text-primary font-bold hover:bg-primary hover:text-on-primary transition-all active:scale-95">Call
+          Now</button>
+        <button
+          class="px-6 py-2 bg-primary-container text-on-primary-container font-bold shadow-sm hover:opacity-90 transition-all active:scale-95">WhatsApp</button>
+      </div>
+    </nav>
+  </header>
+  <!-- Hero Header -->
+  <section class="relative h-[400px] flex items-center justify-center pt-16 overflow-hidden">
+    <div class="absolute inset-0 bg-on-primary-fixed/60 z-10"></div>
+    <img class="absolute inset-0 w-full h-full object-cover"
+      data-alt="A panoramic view of a massive, modern poultry farm construction site at sunset. The architectural steel skeleton of the poultry houses is visible against a warm orange and purple sky, reflecting an industrial yet sustainable atmosphere. Professional wide-angle photography highlights the scale and precision of the stewardship in agricultural construction."
+      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlX72DN4VcRXgqE9qp0xfeSdxX0X0C1kIJsKHUka_PHLF19vU8sqxcUSaBmzx-B_E9H4nboN3aNtBz_rsQsy7v_OGSRwF-FNK6W9722_D6Jo-Z5ssaAWe3eVJENto_vir7bUfFSgZz8bhexIS5BpsF-vk4f2vrn_iHj_Fn5ovgllVpE5IB6w7MhCkvRqu6-6xfac4kp5ZlwJ8PeVyICFoBGY_0JiaPpuCbmmm3zH-fthrvCI0lGEtY5_I1RP4yL5YSFsNMKaN1j8RT" />
+    <div class="relative z-20 text-center px-6">
+      <h1 class="text-5xl md:text-6xl font-bold text-white mb-4 tracking-tight">Our Projects</h1>
+      <p class="text-surface-variant max-w-2xl mx-auto text-lg">Explore our completed poultry farm construction projects
+        across Andhra Pradesh &amp; Telangana.</p>
+    </div>
+  </section>
+  <!-- Filter Bar -->
+  <section class="bg-surface-container-low py-6 sticky top-[72px] z-40 border-b border-outline-variant/10">
+    <div class="max-w-7xl mx-auto px-8">
+      <div class="flex flex-wrap justify-center gap-4">
+        <button class="px-6 py-2 bg-primary text-on-primary rounded font-medium text-sm">All Projects</button>
+        <button
+          class="px-6 py-2 bg-white text-on-surface hover:bg-surface-container transition-colors rounded font-medium text-sm">Broiler
+          Farms</button>
+        <button
+          class="px-6 py-2 bg-white text-on-surface hover:bg-surface-container transition-colors rounded font-medium text-sm">Layer
+          Farms</button>
+        <button
+          class="px-6 py-2 bg-white text-on-surface hover:bg-surface-container transition-colors rounded font-medium text-sm">Ventilation</button>
+        <button
+          class="px-6 py-2 bg-white text-on-surface hover:bg-surface-container transition-colors rounded font-medium text-sm">Turnkey
+          Projects</button>
+      </div>
+    </div>
+  </section>
+  <!-- Featured Project Showcase -->
+  <section class="py-24 bg-surface px-8">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 items-center">
+      <div class="w-full lg:w-3/5 relative group">
+        <div
+          class="absolute -inset-4 bg-primary/5 rounded-lg -z-10 group-hover:bg-primary/10 transition-all duration-500">
+        </div>
+        <img class="w-full aspect-video object-cover rounded-lg shadow-xl"
+          data-alt="Close-up high-definition photograph of a newly constructed large-scale broiler farm interior. The image showcases advanced automated feeding lines, metallic ventilation systems, and a perfectly clean, industrial concrete floor. The lighting is bright and even, emphasizing the sterile and efficient design required for high-capacity poultry stewardship."
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgGRjGl646-dBo-3FsBJrhQToMqURKSYkUracxEXathw_GXA_hanzxb-LdObkcrKHqbp1WtPnC_7-4Ap0X91ZN3Pde_1utAEd386383-1eIs-04GdIpsOgoPhzaB82ZjM3SoriiSMCSo8ae7T82pAm5buoQy6eo2vke5EVsVPzZJa2pZr0YSiIJTJUA_PvAb-Ujd9wweV79OjU_Pf1mI3L0taHM_ZwsBKJRZ6TJHics3ov4iR4y-0-YB_DLLxpxAJfRzzkYWh2gjbe" />
+        <div
+          class="absolute top-6 left-6 px-4 py-2 bg-tertiary-fixed-dim text-on-tertiary-fixed font-bold text-xs uppercase tracking-widest">
+          Featured Project</div>
+      </div>
+      <div class="w-full lg:w-2/5 space-y-6">
+        <div class="space-y-2">
+          <span class="text-primary font-bold tracking-widest text-sm uppercase">Broiler Excellence</span>
+          <h2 class="text-4xl font-bold leading-tight">20,000 Bird Capacity Broiler Farm</h2>
+          <p class="text-on-surface-variant flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary">location_on</span> Rajahmundry, Andhra Pradesh
+          </p>
+        </div>
+        <div class="h-1 w-20 bg-primary"></div>
+        <ul class="space-y-4 pt-4">
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-xl"
+              style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span class="text-on-surface-variant">Complete shed construction with high-grade steel.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-xl"
+              style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span class="text-on-surface-variant">Fully automated environmental control (EC) ventilation.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-xl"
+              style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span class="text-on-surface-variant">Integrated nipple drinking &amp; feeding water systems.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-xl"
+              style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span class="text-on-surface-variant">Industrial grade electrical &amp; power backup installation.</span>
+          </li>
+        </ul>
+        <button
+          class="mt-8 px-10 py-4 bg-primary text-white font-bold rounded-lg hover:shadow-lg hover:-translate-y-1 transition-all">View
+          Full Project</button>
+      </div>
+    </div>
+  </section>
+  <!-- Project Grid -->
+  <section class="py-24 bg-surface-container-low px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="mb-16 text-center lg:text-left">
+        <h2 class="text-4xl font-bold mb-4">Construction Portfolio</h2>
+        <p class="text-on-surface-variant max-w-xl">Proven track record of delivering high-efficiency agricultural
+          infrastructure across the region.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div
+          class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/10">
+          <img class="w-full h-56 object-cover"
+            data-alt="A completed professional layer farm project in Telangana. The image features rows of organized housing structures under a clear blue sky, demonstrating architectural precision and large-scale agricultural engineering. The lighting is natural and bright, showcasing the clean, finished look of the site."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAu9dEVbSKCjXohpSOUTKt9weAzzTETQeKSXVJWwByjik_if79kKWQ7Gsv8MOyiuUGFj9sJcrgHwTUJqvlvGfPC_QJPTxii1W-gqcJ_h4SlI1s-lipe_SXYRNExO8rVIGJmbfLxZhPnfDjcMSI5hqMA2JMSeBIcIb3VyjYYUGG9BXWdYA48zheb7AToS_FgPrmHGJV3Vc1S-iYNUGgC786nn3PzQlOmwg29ygn5bccFZPkltQQqoHRml52xmQJDjDjnAOrCzhyCYTA0" />
+          <div class="p-8 space-y-4">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-xl font-bold">Mahabubnagar Layer Unit</h3>
+                <p class="text-sm text-on-surface-variant">Telangana</p>
+              </div>
+              <span
+                class="bg-secondary-container text-on-secondary-container px-3 py-1 text-[10px] font-black uppercase tracking-widest">50,000
+                Birds</span>
+            </div>
+            <p class="text-on-surface-variant text-sm line-clamp-2">Multi-tier battery cage system with automated waste
+              management and climate control.</p>
+            <button
+              class="w-full py-3 border-2 border-primary text-primary font-bold text-sm rounded hover:bg-primary hover:text-white transition-colors">View
+              Details</button>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div
+          class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/10">
+          <img class="w-full h-56 object-cover"
+            data-alt="A specialized ventilation system installation in a large poultry house. Huge industrial fans are visible against the metallic structure, conveying power and technical sophistication. The interior lighting is cool-toned, emphasizing the Avi Farms and environmental control precision."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAoGKlz136R5gdlusikByTNVpKb8HkK8qYVpqvsywS70WbuLV2T3VSgbygPyjdAnO2XlQWt_s6_yNRMux2CnmVWNW9T3zh900OkQ2ztx3k6VHeWgDGuQbANNkf8gS4U_t8wINAevcAUkcFc5KbUbrbnP4WZSkqNwd2Yw_3YdQArdo6sNN80N6ddM75yY3T0nwijyjAnNsZY_AVCCYxFxyzdqREhQhG9LkvRw9hR16XXfKCatn9X8uItrpiKXSiJox0I6N4CtVj6ds-" />
+          <div class="p-8 space-y-4">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-xl font-bold">Nellore EC Ventilation</h3>
+                <p class="text-sm text-on-surface-variant">Andhra Pradesh</p>
+              </div>
+              <span
+                class="bg-secondary-container text-on-secondary-container px-3 py-1 text-[10px] font-black uppercase tracking-widest">High
+                Flow</span>
+            </div>
+            <p class="text-on-surface-variant text-sm line-clamp-2">Retrofitting an existing farm with state-of-the-art
+              tunnel ventilation and cooling pads.</p>
+            <button
+              class="w-full py-3 border-2 border-primary text-primary font-bold text-sm rounded hover:bg-primary hover:text-white transition-colors">View
+              Details</button>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div
+          class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/10">
+          <img class="w-full h-56 object-cover"
+            data-alt="Aerial drone photography of a turnkey poultry project site in Guntur. The image shows multiple parallel sheds at different stages of construction, integrated into a lush green landscape. The shot emphasizes the structural grid and the massive scale of the stewardship provided by the construction business."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC04RcpxrOEfQriRzDF474iFUZukbk3H5mPGFGv5Ia-6Mov99pWU_KNMwBVpnIwSF6T_vtUdUMeD_K3Bv5Gvozfblx8t-YNQq6PkBAYqZxh54gz8m0Z9wjq7TkmcmXy13gEJ0_z9rz4Hmr0hBR8cYCs9wivUEiK2Tz9ZLonELHvwhhsVoxwovicwuMRQmR2spkubP78aLWy09EqIu4qSeMEe1sgwA1dTOKoxtr8o0wyF0BQ5W4UuS79oZW_XW52k3vTdosSJWw82HUD" />
+          <div class="p-8 space-y-4">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-xl font-bold">Guntur Turnkey Farm</h3>
+                <p class="text-sm text-on-surface-variant">Andhra Pradesh</p>
+              </div>
+              <span
+                class="bg-secondary-container text-on-secondary-container px-3 py-1 text-[10px] font-black uppercase tracking-widest">35,000
+                Birds</span>
+            </div>
+            <p class="text-on-surface-variant text-sm line-clamp-2">From site leveling to final bird placement, a
+              full-scale turnkey solution for a broiler client.</p>
+            <button
+              class="w-full py-3 border-2 border-primary text-primary font-bold text-sm rounded hover:bg-primary hover:text-white transition-colors">View
+              Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Before & After Transformation -->
+  <section class="py-24 bg-surface px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold">Transformation Journey</h2>
+        <p class="text-on-surface-variant mt-2">Witness the stewardship in action from barren land to world-class
+          facility.</p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-px bg-outline-variant/20 overflow-hidden shadow-2xl">
+        <div class="relative">
+          <div class="absolute top-6 left-6 z-10 px-4 py-2 bg-black/50 text-white font-bold text-xs uppercase">Before
+          </div>
+          <img class="w-full h-[500px] object-cover grayscale opacity-80"
+            data-alt="A vast, empty agricultural field under a dusty, hazy sky. The land is flat and undeveloped, showing the 'before' state of a construction project. The tone is muted and rustic, providing a stark contrast to the modern construction that will follow."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2a7L3V8kU-7GIEfYcMcHoRcGKQKGrfVbVawHHQEQ3euGJaXLkwtlmiV-rqesQaDUz702rTX1buQifxXiIL0f_yTm09f4bfH0bJZeJnkbZMDKlHZdxDTM0UTjm1EoJAQwEMHSc2bwHy01gHV46jMSyeqBKMOkI9JCvahrn8O03CaFzfug_iRRGUSfDECDUNAuG3uU8hnHV0X9ls_-dPrZ-DZNu73yA_3Yy5gsXheRXKUVKzJsHjOcAC9aPka7tX9_LSvVN7kW0COvn" />
+        </div>
+        <div class="relative">
+          <div class="absolute top-6 left-6 z-10 px-4 py-2 bg-primary text-white font-bold text-xs uppercase">After (120
+            Days)</div>
+          <img class="w-full h-[500px] object-cover"
+            data-alt="The same agricultural site but now occupied by a sleek, modern industrial poultry house with white metallic walls and advanced roof systems. The setting is vibrant and clean, with organized pathways and a sense of professional stewardship and completed high-end construction."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6exN5YNeTUn8tw_wOPjfUXyNl7Kfw9A02b1QSGeMdZ26xGSVuRxupxmKDaotECbKif3ZNHpkcFdVs33yY9XT_BDs2BCzvUfaEIPyBEIZLX2XTD_RB3bGbsMRPNPPWHNnBFkiVsv8PbIG_TbmKNELVvth2BhHoW0lCFtsV7PI-ugWa4LHgthcLfj1Kh2gKhhX2jclGAL2SNxcGmd8u9uiGoooncRlGEm7wH9kEtlT2Bde8o61JlQlWC3SWFBRGKkGweOYqadIKyptW" />
+        </div>
+      </div>
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-12 bg-surface-container-low p-10">
+        <div>
+          <h4 class="text-lg font-bold text-primary mb-2">Scope</h4>
+          <p class="text-sm text-on-surface-variant">40,000 sq.ft. Automated Broiler House with solar integration and
+            waste recycling unit.</p>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold text-primary mb-2">Timeline</h4>
+          <p class="text-sm text-on-surface-variant">Phase 1 (Foundation) completed in 20 days. Final handover in
+            exactly 120 days from ground-breaking.</p>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold text-primary mb-2">Outcome</h4>
+          <p class="text-sm text-on-surface-variant">Achieved 15% better feed conversion ratio (FCR) due to superior
+            environmental control systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Construction Process Gallery -->
+  <section class="py-24 bg-surface-container px-8">
+    <div class="max-w-7xl mx-auto overflow-hidden">
+      <h2 class="text-4xl font-bold mb-16 text-center">Our Construction Process</h2>
+      <div class="flex flex-nowrap overflow-x-auto pb-12 gap-8 snap-x no-scrollbar">
+        <!-- Step 1 -->
+        <div class="min-w-[300px] md:min-w-[400px] snap-center bg-surface p-8 shadow-sm group">
+          <div class="text-6xl font-black text-primary/10 mb-6 group-hover:text-primary/20 transition-colors">01</div>
+          <h3 class="text-xl font-bold mb-4">Foundation &amp; Civil</h3>
+          <p class="text-on-surface-variant text-sm mb-6">Reinforced concrete foundations designed to withstand extreme
+            tropical weather conditions.</p>
+          <img class="w-full h-48 object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+            data-alt="A construction site with workers pouring concrete for a large foundation. Rebar is visible in the ground, and the atmosphere is busy with industrial activity. The lighting is bright morning sun, highlighting the early stages of a high-quality agricultural structure."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA03sg9CujZGCX7Ss1OTm-68HdvdHpwx3u3qP2x0keSPbJiZDorPkY-ioKgemgqn1_oeFjNSs4zqOU0aSkUzDaji_Oj_ovCX8v7Q0L6syiJUjuqSh2tDkhq-3V6bRSl-E6dA_hjP2Fw0rFM4hXTxWzPz7gL9F5V4eI8xQ3oaFNViVNYNagw3hsfL4kq1mNnYSNxiage83jS2iMqTc7yjNycoa5_pW2RIUzF_h63VcuFg8DPIMGL9K-bu8CzER4WDX2PWWs9ZzE4l4YT" />
+        </div>
+        <!-- Step 2 -->
+        <div class="min-w-[300px] md:min-w-[400px] snap-center bg-surface p-8 shadow-sm group">
+          <div class="text-6xl font-black text-primary/10 mb-6 group-hover:text-primary/20 transition-colors">02</div>
+          <h3 class="text-xl font-bold mb-4">Steel Structure</h3>
+          <p class="text-on-surface-variant text-sm mb-6">Heavy-duty galvanized steel frames ensuring 25+ years of
+            structural integrity and safety.</p>
+          <img class="w-full h-48 object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+            data-alt="The steel skeleton of a large warehouse being assembled. Cranes are visible against a bright blue sky, showing the precision of the industrial framework. The scene is clean and professional, emphasizing engineering excellence."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5LliCwPY3cd51t9wr0WDqEr8ufmESdxnp5TZmfB265PtbcDTgLViCxeyrgrUazHJPqPVAlxmhHtduoqjxO0A0LiWuG94vlx3myhSR5Mlvcg30ZkZkSI25sgXIWi4EoqdZarodyNkGwWMP6BOfeCSmhYKYIW0RTt6WjM_Dp0UziBHmP_Y_7Yal9K5DqFc5v9qhBSJknAXe1Joy5jcUYcArkErsYyONXsaEBCDg-0ttUJB0PTYgaXghHNZ3lJRIwgHj9GJv3Cyi5RYI" />
+        </div>
+        <!-- Step 3 -->
+        <div class="min-w-[300px] md:min-w-[400px] snap-center bg-surface p-8 shadow-sm group">
+          <div class="text-6xl font-black text-primary/10 mb-6 group-hover:text-primary/20 transition-colors">03</div>
+          <h3 class="text-xl font-bold mb-4">Roofing &amp; Walls</h3>
+          <p class="text-on-surface-variant text-sm mb-6">Thermal-insulated panels that maintain optimal temperatures
+            and reduce energy costs.</p>
+          <img class="w-full h-48 object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+            data-alt="Workers installing large insulated roof panels on a long industrial building. The perspective is from below, showing the scale and the repetitive geometry of the stewardship in roofing technology."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuADRKnX-eTSFtFY4IPke3m6RxnePIYNZCuNMTzAWybLvXXfnsaRIUj5dwmFGuGtElXeF2HykBx3ys5h9RMOqAQ-5v__Asznjl8JZtdgfnWrYQG0KRoETSIDaYT1YHA391Zw4oe2J8YGE8ApYHfaASbQX0zJmXIn4j4jqR2ykTLxedHIkKRO-Lq2ccoYMqtBVxqLGcO-iqyxzdH3xNU3w_nWSWo-ysFa-NiMiUIogDO4wFvz6aVny5YvrDlZBjSRPB2aHuyRHEc6T_dO" />
+        </div>
+        <!-- Step 4 -->
+        <div class="min-w-[300px] md:min-w-[400px] snap-center bg-surface p-8 shadow-sm group">
+          <div class="text-6xl font-black text-primary/10 mb-6 group-hover:text-primary/20 transition-colors">04</div>
+          <h3 class="text-xl font-bold mb-4">Interior Systems</h3>
+          <p class="text-on-surface-variant text-sm mb-6">Final installation of automated feeding, watering, and climate
+            control electronics.</p>
+          <img class="w-full h-48 object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+            data-alt="Close-up of internal control panels and electronic sensors inside a poultry farm. The wiring is neatly organized, and digital displays show temperature data, representing the high-tech conclusion of the project."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX8agxseB-mk-Hnw4apwEOTkkxxRCUtZvgaFhHNZoKS1y0z6A3os4UXiYT-L_ZgHkj2PZiOS3Kv0G6VshKbkWmdu8EH32TjFfI3KIbndQ3H7GtqwQOE2YP0EZDWs4R-UGGMD1I91CKMcuDnKabbl5xnZaDqfryt6j94xDHI3jqYkDmtSNqygx6MySlV0G8-t_lIUxj_UFBV4ScnYld5CGsk833SxcBRyB9HntIPtZMTdT8-U6_DnYIBA-176UlnXx5dyE11QwV8Ae5" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Simple Testimonials -->
+  <section class="py-24 bg-surface px-8">
+    <div class="max-w-4xl mx-auto">
+      <div class="space-y-16">
+        <div class="relative pl-12 border-l-4 border-tertiary">
+          <span class="material-symbols-outlined absolute -left-6 top-0 text-tertiary bg-white text-4xl"
+            style="font-variation-settings: 'FILL' 1;">format_quote</span>
+          <p class="text-2xl font-medium leading-relaxed italic text-on-surface">"Avi Farms transformed our
+            farming operations. The precision of their EC systems has drastically reduced mortality rates and improved
+            our ROI in just the first year."</p>
+          <div class="mt-8">
+            <p class="font-bold text-lg">M. Ramakrishna Rao</p>
+            <p class="text-primary text-sm font-bold uppercase tracking-widest">Director, Rao Poultry Farms, Guntur</p>
+          </div>
+        </div>
+        <div class="relative pl-12 border-l-4 border-tertiary">
+          <span class="material-symbols-outlined absolute -left-6 top-0 text-tertiary bg-white text-4xl"
+            style="font-variation-settings: 'FILL' 1;">format_quote</span>
+          <p class="text-2xl font-medium leading-relaxed italic text-on-surface">"Their professionalism is unmatched.
+            From the initial blueprint to the final handover, the transparency and adherence to timelines were
+            exemplary."</p>
+          <div class="mt-8">
+            <p class="font-bold text-lg">S. Venkatesh</p>
+            <p class="text-primary text-sm font-bold uppercase tracking-widest">Managing Partner, Green Field Broilers,
+              Warangal</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Bottom CTA -->
+  <section class="py-24 bg-primary px-8 relative overflow-hidden">
+    <div class="absolute right-0 bottom-0 opacity-5 -rotate-12 transform translate-x-20 translate-y-20">
+      <span class="material-symbols-outlined text-[400px] text-white">agriculture</span>
+    </div>
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Planning Your Poultry Farm?</h2>
+      <p class="text-primary-fixed mb-12 text-lg">Partner with the leaders in agricultural construction stewardship to
+        build your future today.</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-6">
+        <button
+          class="px-10 py-5 bg-tertiary-fixed-dim text-on-tertiary-fixed font-bold rounded-lg shadow-xl hover:scale-105 transition-all">Get
+          Free Consultation</button>
+        <button
+          class="px-10 py-5 border-2 border-white text-white font-bold rounded-lg hover:bg-white hover:text-primary transition-all">Contact
+          Us</button>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="bg-zinc-100 border-t border-zinc-200">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto">
+      <div class="md:col-span-1">
+        <div class="text-2xl font-black text-teal-900 mb-4 font-display uppercase tracking-widest">
+          Avi Farms
+        </div>
+        <p class="text-zinc-500 text-sm leading-relaxed mb-6 font-body">
+          Pioneers in high-end agricultural construction and environmental control systems across South India.
+        </p>
+        <div class="flex gap-4">
+          <a class="w-8 h-8 bg-zinc-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
+            href="#">
+            <span class="material-symbols-outlined text-sm">social_leaderboard</span>
+          </a>
+          <a class="w-8 h-8 bg-zinc-200 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
+            href="#">
+            <span class="material-symbols-outlined text-sm">chat</span>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold text-teal-900 mb-6 uppercase text-sm tracking-widest">Quick Links</h4>
+        <ul class="space-y-3 text-sm font-body">
+          <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+              href="/index.html">Home</a></li>
+          <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+              href="/AboutUs.html">About Us</a></li>
+          <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+              href="/projects.html">Projects</a></li>
+          <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+              href="/ContactUs.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-teal-900 mb-6 uppercase text-sm tracking-widest">Services</h4>
+        <ul class="space-y-3 text-sm font-body">
+          <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+              href="/services.html#FarmConstruction">Farm Construction</a></li>
+          <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+              href="/services.html#ChicksProvision">Chicks Provision</a></li>
+          <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+              href="/services.html#Feed&MedicinesSupply">Feed & Medicines Supply</a></li>
+          <li><a class="text-zinc-500 hover:underline decoration-amber-500 underline-offset-4 transition-all"
+              href="/services.html#Buy-BackProgram">Buy-Back Program</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-teal-900 mb-6 uppercase text-sm tracking-widest">Contact Info</h4>
+        <ul class="space-y-4 text-sm font-body">
+          <li class="flex gap-3">
+            <span class="material-symbols-outlined text-primary text-lg">call</span>
+            <span class="text-zinc-500">+91 98765 43210</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="material-symbols-outlined text-primary text-lg">chat</span>
+            <span class="text-zinc-500">WhatsApp Support</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="material-symbols-outlined text-primary text-lg">location_on</span>
+            <span class="text-zinc-500">Main Road, Kakinada,<br>Andhra Pradesh</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="bg-zinc-200 py-6 px-12">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-zinc-500 text-xs font-body">© 2026 Avi Farms. All Rights Reserved.</p>
+        <div class="flex gap-8">
+          <a class="text-zinc-500 text-xs hover:text-teal-900" href="#">Privacy Policy</a>
+          <a class="text-zinc-500 text-xs hover:text-teal-900" href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
