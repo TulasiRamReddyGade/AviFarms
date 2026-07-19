@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Integration | Avi Farms - Industrial Stewardship</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#1f7a63",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#261900",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#00513f",
+                        "tertiary-container": "#8c6600",
+                        "surface-bright": "#fcf9f8",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#f0eded",
+                        "on-surface": "#1b1c1c",
+                        "secondary-fixed-dim": "#90d4bc",
+                        "surface": "#fcf9f8",
+                        "tertiary": "#6e4f00",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#b1ffe4",
+                        "on-primary-fixed": "#002018",
+                        "tertiary-fixed": "#ffdea3",
+                        "primary": "#00604c",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#1b1c1c",
+                        "outline": "#6e7a74",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "on-tertiary-fixed-variant": "#5d4200",
+                        "on-surface-variant": "#3e4945",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "secondary": "#246956",
+                        "outline-variant": "#bec9c3",
+                        "on-secondary-container": "#2b705c",
+                        "primary-fixed": "#9ef3d7",
+                        "on-secondary-fixed": "#002118",
+                        "background": "#fcf9f8",
+                        "tertiary-fixed-dim": "#fdbc13",
+                        "on-tertiary-container": "#ffedd0",
+                        "on-primary-fixed-variant": "#005140",
+                        "inverse-primary": "#82d6bb",
+                        "secondary-container": "#acf1d7",
+                        "surface-dim": "#dcd9d9",
+                        "primary-fixed-dim": "#82d6bb",
+                        "surface-variant": "#e4e2e1",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#016b55",
+                        "inverse-surface": "#303030",
+                        "inverse-on-surface": "#f3f0f0",
+                        "surface-container-high": "#eae7e7",
+                        "secondary-fixed": "#acf1d7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "display": ["Space Grotesk"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .text-stroke {
+            -webkit-text-stroke: 1px currentColor;
+            color: transparent;
+        }
+
+        /* Custom spacing as per Industrial Stewardship rule */
+        .section-gap {
+            margin-top: 6rem;
+            margin-bottom: 6rem;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl shadow-sm">
+        <div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+            <div class="font-headline text-2xl font-bold tracking-tight text-primary">AVIFARMS INDIA PVT LTD</div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                    href="./index.html">Home</a>
+                <a class="text-primary font-bold border-b-2 border-primary pb-1 font-label text-label-md"
+                    href="./Integration.html">Integration</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                    href="./Construction.html">Construction</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                    href="./projects.html">Projects</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                    href="./services.html">Services</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                    href="./AboutUs.html">About</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                    href="./ContactUs.html">Contact</a>
+            </div>
+            <button
+                class="bg-tertiary-fixed-dim text-on-tertiary-fixed px-6 py-2.5 font-bold rounded-lg hover:opacity-90 transition-opacity">
+                Request a Quote
+            </button>
+        </div>
+    </nav>
+    <main class="pt-24 overflow-hidden">
+        <!-- Hero Section: The Integrated Core -->
+        <section class="px-8 max-w-screen-2xl mx-auto flex flex-col md:flex-row items-center gap-16 section-gap">
+            <div class="md:w-1/2 space-y-8">
+                <span
+                    class="inline-block px-4 py-1 bg-secondary-container text-on-secondary-container font-label text-sm font-semibold tracking-widest uppercase">70%
+                    Core Model</span>
+                <h1 class="font-display text-5xl md:text-7xl font-bold leading-tight tracking-tighter">
+                    The Architecture of <br /><span class="text-primary italic">Stewardship.</span>
+                </h1>
+                <p class="text-body-lg text-on-surface-variant max-w-xl leading-relaxed">
+                    Integration isn't just a business model at Avi Farms—it's our operational DNA. We've optimized 70%
+                    of our supply chain to create a closed-loop system that reduces risk and maximizes efficiency for
+                    every partner.
+                </p>
+                <div class="flex items-center gap-6 pt-4">
+                    <div class="flex flex-col">
+                        <span class="text-4xl font-headline font-bold text-primary">24/7</span>
+                        <span class="text-sm font-label text-outline uppercase tracking-wider">Precision
+                            Monitoring</span>
+                    </div>
+                    <div class="w-px h-12 bg-outline-variant/30"></div>
+                    <div class="flex flex-col">
+                        <span class="text-4xl font-headline font-bold text-primary">100%</span>
+                        <span class="text-sm font-label text-outline uppercase tracking-wider">Buy-back Guarantee</span>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative aspect-square">
+                <div class="absolute inset-0 bg-primary/10 rounded-full scale-110 blur-3xl opacity-30"></div>
+                <div class="relative w-full h-full rounded-lg overflow-hidden group">
+                    <img class="w-full h-full object-cover grayscale-[0.2] group-hover:scale-105 transition-transform duration-700"
+                        data-alt="A high-angle architectural photograph of a modern, sustainable poultry facility at sunrise. The structure features clean industrial lines, metallic silver ventilation systems, and deep forest green accents, reflecting the Avi Farms brand identity. The soft morning light illuminates the vast, professional landscape, highlighting the balance between heavy engineering and environmental stewardship."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-xa1ylmb21yZes6PH3ER037P9eRxyV7Qx7njgJCV7ICoY1tFmhuyzkNPqVkNnTPX9_ZGta7oem-VEthmARRptOOlyaMLFI9e9A2_STl3zwg_cw0-0Oafh4HD2nckyyQxatj6LQ9R4yAnwbte8LClO-tBzW3hRGzmcEhUQvdgJ5QNIgjMWN3IfvfGWlbDtMXO6tjttsFKOUkqvtWfrFRFrTy2JUHBDR6mTtCwEdXs5-Sdqxrut8J0Gvw" />
+                </div>
+            </div>
+        </section>
+        <!-- 4 Pillars Infographic Section -->
+        <section class="bg-surface-container py-24">
+            <div class="max-w-screen-2xl mx-auto px-8">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+                    <div class="max-w-2xl">
+                        <h2 class="font-display text-4xl font-bold tracking-tight mb-4 text-on-surface">The 4-Pillar
+                            Integration Model</h2>
+                        <p class="text-on-surface-variant text-body-lg">Our systematic approach removes variables,
+                            turning industrial farming into a predictable, engineered success story.</p>
+                    </div>
+                    <div class="text-primary font-display text-8xl font-black opacity-10 select-none">PILLARS</div>
+                </div>
+                <!-- Bento Grid Flow -->
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4 relative">
+                    <!-- Connector Line (Hidden on Mobile) -->
+                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-px bg-outline-variant/20 -z-0"></div>
+                    <!-- Pillar 1: Engineered Construction -->
+                    <div
+                        class="group relative z-10 bg-surface-container-lowest p-8 flex flex-col gap-12 hover:shadow-xl transition-all duration-500 rounded-lg border-b-4 border-primary">
+                        <div class="flex justify-between items-start">
+                            <span class="text-5xl font-display font-black text-outline/20">01</span>
+                            <span
+                                class="material-symbols-outlined text-4xl text-primary p-3 bg-secondary-container rounded-lg">architecture</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-bold mb-3">Engineered Construction</h3>
+                            <p class="text-sm text-on-surface-variant leading-relaxed">
+                                Structural steel and advanced climate-control EC systems tailored for localized
+                                environmental stressors.
+                            </p>
+                        </div>
+                        <ul class="space-y-2 mt-auto">
+                            <li class="flex items-center gap-2 text-xs font-semibold text-primary"><span
+                                    class="material-symbols-outlined text-[16px]">check_circle</span> ISO Certified
+                                Materials</li>
+                            <li class="flex items-center gap-2 text-xs font-semibold text-primary"><span
+                                    class="material-symbols-outlined text-[16px]">check_circle</span> Automated
+                                Ventilation</li>
+                        </ul>
+                    </div>
+                    <!-- Pillar 2: Premium Chick Provision -->
+                    <div
+                        class="group relative z-10 bg-surface-container-lowest p-8 flex flex-col gap-12 hover:shadow-xl transition-all duration-500 rounded-lg border-b-4 border-primary/60">
+                        <div class="flex justify-between items-start">
+                            <span class="text-5xl font-display font-black text-outline/20">02</span>
+                            <span
+                                class="material-symbols-outlined text-4xl text-primary p-3 bg-secondary-container rounded-lg">nest_multi_room</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-bold mb-3">Premium Chick Provision</h3>
+                            <p class="text-sm text-on-surface-variant leading-relaxed">
+                                Genetically superior day-old chicks delivered from our biosecure hatcheries to ensure
+                                peak performance.
+                            </p>
+                        </div>
+                        <ul class="space-y-2 mt-auto">
+                            <li class="flex items-center gap-2 text-xs font-semibold text-primary"><span
+                                    class="material-symbols-outlined text-[16px]">check_circle</span> High Survival
+                                Rates</li>
+                            <li class="flex items-center gap-2 text-xs font-semibold text-primary"><span
+                                    class="material-symbols-outlined text-[16px]">check_circle</span> Genetic
+                                Traceability</li>
+                        </ul>
+                    </div>
+                    <!-- Pillar 3: Precision Nutrition -->
+                    <div
+                        class="group relative z-10 bg-surface-container-lowest p-8 flex flex-col gap-12 hover:shadow-xl transition-all duration-500 rounded-lg border-b-4 border-primary/30">
+                        <div class="flex justify-between items-start">
+                            <span class="text-5xl font-display font-black text-outline/20">03</span>
+                            <span
+                                class="material-symbols-outlined text-4xl text-primary p-3 bg-secondary-container rounded-lg">science</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-bold mb-3">Precision Nutrition</h3>
+                            <p class="text-sm text-on-surface-variant leading-relaxed">
+                                Proprietary feed blends and medical-grade oversight to optimize Feed Conversion Ratios
+                                (FCR).
+                            </p>
+                        </div>
+                        <ul class="space-y-2 mt-auto">
+                            <li class="flex items-center gap-2 text-xs font-semibold text-primary"><span
+                                    class="material-symbols-outlined text-[16px]">check_circle</span> Data-Driven Feed
+                            </li>
+                            <li class="flex items-center gap-2 text-xs font-semibold text-primary"><span
+                                    class="material-symbols-outlined text-[16px]">check_circle</span> Real-time Health
+                                Tech</li>
+                        </ul>
+                    </div>
+                    <!-- Pillar 4: Guaranteed Buy-back -->
+                    <div
+                        class="group relative z-10 bg-surface-container-lowest p-8 flex flex-col gap-12 hover:shadow-xl transition-all duration-500 rounded-lg border-b-4 border-tertiary-fixed-dim">
+                        <div class="flex justify-between items-start">
+                            <span class="text-5xl font-display font-black text-outline/20">04</span>
+                            <span
+                                class="material-symbols-outlined text-4xl text-tertiary p-3 bg-tertiary-fixed rounded-lg">handshake</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-bold mb-3">Guaranteed Buy-back</h3>
+                            <p class="text-sm text-on-surface-variant leading-relaxed">
+                                Market volatility is neutralized by our contract-locked buy-back price, securing your
+                                operational profit.
+                            </p>
+                        </div>
+                        <ul class="space-y-2 mt-auto">
+                            <li class="flex items-center gap-2 text-xs font-semibold text-tertiary"><span
+                                    class="material-symbols-outlined text-[16px] fill-icon">shield_with_heart</span>
+                                Zero Market Risk</li>
+                            <li class="flex items-center gap-2 text-xs font-semibold text-tertiary"><span
+                                    class="material-symbols-outlined text-[16px] fill-icon">monetization_on</span>
+                                Scalable Cash Flow</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Technical Deep Dive: The EC Control Center -->
+        <section class="max-w-screen-2xl mx-auto px-8 section-gap">
+            <div class="flex flex-col lg:flex-row bg-surface-container-high rounded-xl overflow-hidden min-h-[600px]">
+                <div class="lg:w-1/2 p-12 md:p-20 flex flex-col justify-center">
+                    <h2 class="font-display text-4xl font-bold mb-6">Environmental Precision <br />Engineering</h2>
+                    <p class="text-on-surface-variant mb-10 leading-relaxed max-w-lg">
+                        70% of your farm's performance is determined by the environmental control system. Our
+                        integration model includes custom-programmed control hubs that manage airflow, light, and
+                        temperature within 0.1° of variance.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="space-y-2">
+                            <div class="font-display text-2xl font-bold text-primary">0.1°</div>
+                            <div class="text-xs font-label uppercase tracking-widest text-outline">Temp Tolerance</div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="font-display text-2xl font-bold text-primary">2.4m/s</div>
+                            <div class="text-xs font-label uppercase tracking-widest text-outline">Air Velocity</div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="font-display text-2xl font-bold text-primary">98%</div>
+                            <div class="text-xs font-label uppercase tracking-widest text-outline">Uptime Target</div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="font-display text-2xl font-bold text-primary">Real-Time</div>
+                            <div class="text-xs font-label uppercase tracking-widest text-outline">Telemetry Sync</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 relative bg-surface-dim overflow-hidden">
+                    <img class="w-full h-full object-cover"
+                        data-alt="A macro close-up of a high-tech agricultural control panel, featuring brushed metallic surfaces, glowing digital readouts in soft teal and primary green, and precisely organized electrical components. The industrial lighting creates sharp highlights and soft shadows, emphasizing technical complexity and expert engineering. The overall aesthetic is clean, professional, and sophisticated."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxj-OjZZsUzVQJtFNqSxS_EvL3OzGDsc-XQ6kYPCx80Vp_TjeRJtMw2FkLljee1-KOUTbQLky_F-f9pnDZMEMngutKfOX6STQidjmxHvt4dJmRs2Cz0rCUtS5Ni2PctBWE3AYY5ByNo1SaGQYls25Fui_dSqphk5h_SLhKiEQLCmVZ4E-yMbQo-k44p_liOqkxbElKTAn3KiruEgpyi_W3_pvl8VEiu37hU8BtF9HoBggUXafiFe851g" />
+                    <!-- Floating Data Chip -->
+                    <div
+                        class="absolute bottom-8 right-8 bg-surface-container-lowest/90 backdrop-blur p-6 border-l-4 border-primary shadow-2xl max-w-xs">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                            <span class="text-[10px] font-label uppercase font-bold text-primary tracking-widest">System
+                                Status: Optimal</span>
+                        </div>
+                        <p class="text-xs font-body italic text-on-surface-variant">"Integration allows us to monitor
+                            farm conditions 5,000 miles away with the same precision as being on-site."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Trust Statistics -->
+        <section class="max-w-screen-2xl mx-auto px-8 section-gap">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="space-y-4 text-center md:text-left">
+                    <div class="font-display text-6xl font-bold text-primary">20+</div>
+                    <h4 class="font-headline text-lg font-bold">Years of Stewardship</h4>
+                    <p class="text-on-surface-variant text-sm">Two decades of refining the poultry integration model
+                        across diverse climatic regions.</p>
+                </div>
+                <div class="space-y-4 text-center md:text-left">
+                    <div class="font-display text-6xl font-bold text-primary">150M+</div>
+                    <h4 class="font-headline text-lg font-bold">Chicks Provisioned</h4>
+                    <p class="text-on-surface-variant text-sm">A massive scale of operation that provides the backbone
+                        for national food security.</p>
+                </div>
+                <div class="space-y-4 text-center md:text-left">
+                    <div class="font-display text-6xl font-bold text-primary">0%</div>
+                    <h4 class="font-headline text-lg font-bold">Market Rejection Rate</h4>
+                    <p class="text-on-surface-variant text-sm">Our buy-back guarantee ensures that no farmer is left
+                        with unsellable inventory due to market shifts.</p>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Canvas -->
+        <section class="mx-8 mb-24">
+            <div
+                class="max-w-screen-2xl mx-auto bg-primary text-on-primary p-12 md:p-24 rounded-2xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-12">
+                <div
+                    class="absolute top-0 right-0 w-1/2 h-full bg-white/5 skew-x-[-20deg] translate-x-1/2 pointer-events-none">
+                </div>
+                <div class="relative z-10 max-w-xl">
+                    <h2 class="font-display text-4xl md:text-5xl font-bold mb-6">Ready to integrate <br />your future?
+                    </h2>
+                    <p class="text-primary-fixed/80 text-lg leading-relaxed">
+                        Join the 70% of operations already thriving under the Avi Farms integrated model. Secure your
+                        infrastructure, your supply, and your revenue in one move.
+                    </p>
+                </div>
+                <div class="relative z-10 flex flex-col sm:flex-row gap-4">
+                    <button
+                        class="bg-tertiary-fixed-dim text-on-tertiary-fixed px-10 py-4 rounded-lg font-bold text-lg hover:bg-tertiary transition-all shadow-lg">Start
+                        Assessment</button>
+                    <button
+                        class="border border-on-primary/30 text-on-primary px-10 py-4 rounded-lg font-bold text-lg hover:bg-white/10 transition-all">Download
+                        Spec Sheet</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-surface-container dark:bg-surface-container-highest">
+        <div
+            class="flex flex-col md:flex-row justify-between items-start md:items-center w-full px-8 py-12 gap-8 max-w-screen-2xl mx-auto">
+            <div class="flex flex-col gap-4">
+                <div class="font-headline text-xl font-semibold text-primary">Avi Farms</div>
+                <p class="font-body text-body-md text-on-surface-variant max-w-xs">© 2024 Avi Farms. Built for
+                    Industrial Stewardship.</p>
+            </div>
+            <div class="grid grid-cols-2 sm:flex sm:flex-row gap-8">
+                <a class="text-on-surface-variant hover:text-tertiary transition-colors font-body text-body-md"
+                    href="#">Privacy Policy</a>
+                <a class="text-on-surface-variant hover:text-tertiary transition-colors font-body text-body-md"
+                    href="#">Terms of Service</a>
+                <a class="text-on-surface-variant hover:text-tertiary transition-colors font-body text-body-md"
+                    href="#">Biosecurity Standards</a>
+                <a class="text-on-surface-variant hover:text-tertiary transition-colors font-body text-body-md"
+                    href="#">ISO Certification</a>
+            </div>
+            <div class="flex gap-4">
+                <span
+                    class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors">language</span>
+                <span
+                    class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors">hub</span>
+                <span
+                    class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors">verified</span>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Simple scroll parallax for images
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallaxImages = document.querySelectorAll('.group-hover\\:scale-105');
+            parallaxImages.forEach(img => {
+                const speed = 0.05;
+                img.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+    </script>
+</body>
+
+</html>

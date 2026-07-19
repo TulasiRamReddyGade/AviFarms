@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Construction Services | Re-fabricated Engineering Structures</title>
+    <!-- Font Preloads -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Work+Sans:wght@300..600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#1f7a63",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#261900",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#00513f",
+                        "tertiary-container": "#8c6600",
+                        "surface-bright": "#fcf9f8",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#f0eded",
+                        "on-surface": "#1b1c1c",
+                        "secondary-fixed-dim": "#90d4bc",
+                        "surface": "#fcf9f8",
+                        "tertiary": "#6e4f00",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#b1ffe4",
+                        "on-primary-fixed": "#002018",
+                        "tertiary-fixed": "#ffdea3",
+                        "primary": "#00604c",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#1b1c1c",
+                        "outline": "#6e7a74",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "on-tertiary-fixed-variant": "#5d4200",
+                        "on-surface-variant": "#3e4945",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "secondary": "#246956",
+                        "outline-variant": "#bec9c3",
+                        "on-secondary-container": "#2b705c",
+                        "primary-fixed": "#9ef3d7",
+                        "on-secondary-fixed": "#002118",
+                        "background": "#fcf9f8",
+                        "tertiary-fixed-dim": "#fdbc13",
+                        "on-tertiary-container": "#ffedd0",
+                        "on-primary-fixed-variant": "#005140",
+                        "inverse-primary": "#82d6bb",
+                        "secondary-container": "#acf1d7",
+                        "surface-dim": "#dcd9d9",
+                        "primary-fixed-dim": "#82d6bb",
+                        "surface-variant": "#e4e2e1",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#016b55",
+                        "inverse-surface": "#303030",
+                        "inverse-on-surface": "#f3f0f0",
+                        "surface-container-high": "#eae7e7",
+                        "secondary-fixed": "#acf1d7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Work Sans", "sans-serif"],
+                        "label": ["Work Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            vertical-align: middle;
+        }
+
+        .glass-header {
+            background: rgba(252, 249, 248, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #00604c 0%, #1f7a63 100%);
+        }
+
+        .asymmetric-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 2rem;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 w-full z-50 glass-header shadow-sm">
+        <nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl shadow-sm">
+            <div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+                <div class="font-headline text-2xl font-bold tracking-tight text-primary">AVIFARMS INDIA PVT LTD</div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                        href="./index.html">Home</a>
+                    <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                        href="./Integration.html">Integration</a>
+                    <a class="text-primary font-bold border-b-2 border-primary pb-1 font-label text-label-md"
+                        href="./Construction.html">Construction</a>
+                    <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                        href="./projects.html">Projects</a>
+                    <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                        href="./services.html">Services</a>
+                    <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                        href="./AboutUs.html">About</a>
+                    <a class="text-on-surface-variant hover:text-primary transition-colors font-label text-label-md"
+                        href="./ContactUs.html">Contact</a>
+                </div>
+                <button
+                    class="bg-tertiary-fixed-dim text-on-tertiary-fixed px-6 py-2.5 font-bold rounded-lg hover:opacity-90 transition-opacity">
+                    Request a Quote
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main class="pt-20">
+        <!-- Hero Section: Engineering Authority -->
+        <section class="relative min-h-[80vh] flex items-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-primary/40 mix-blend-multiply z-10"></div>
+                <div class="w-full h-full"
+                    data-alt="A cinematic, wide-angle shot of a massive, newly constructed steel-frame industrial poultry shed under a dramatic sunrise. The architectural precision of the structural beams is highlighted by golden morning light, creating sharp shadows. The surrounding landscape is clean and vast, emphasizing a professional and engineered agricultural site. The image has a high-end, architectural photography aesthetic with deep greens and earthy tones."
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBBr9r00vhzguR5PLHH25VPrfDA8uSDIbsc-A6Vd1Lz3kHNjDUxlNCNEx0NK47y5fxQgPjwSW_yNKRRE5GfXfNE48T0GaVzeewWKNE6YwZPWj1uUBW0dXzsmoUz3c_D-wGkVf5oHFZ3vte9L1-Ky2XEUu7o5wlJUuyKgOAuRXlGk4v-FPVd3PhPawvS0st93v2Q_igHEgw4XG7z3MIcc5G_PwaLi7fL3vsjQd6OTEA0H_9vgb_VsXvg1A')">
+                </div>
+            </div>
+            <div class="container mx-auto px-8 relative z-20">
+                <div class="max-w-4xl">
+                    <span
+                        class="inline-block bg-secondary-container text-on-secondary-container px-3 py-1 mb-6 font-label text-xs font-bold uppercase tracking-widest">Sister
+                        Company Expertise</span>
+                    <h1 class="font-display text-5xl md:text-7xl font-bold text-white leading-tight mb-8">
+                        Re-fabricated Engineering <br /> <span class="text-tertiary-fixed-dim">Structures.</span>
+                    </h1>
+                    <p class="font-body text-xl md:text-2xl text-white/90 max-w-2xl leading-relaxed mb-10">
+                        The backbone of Avi Farms. We design and build the structural shells that house our world-class
+                        poultry integration systems.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button
+                            class="bg-primary text-on-primary px-8 py-4 rounded font-bold hover:bg-primary-container transition-all">Download
+                            Spec Guide</button>
+                        <button
+                            class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded font-bold hover:bg-white/20 transition-all">View
+                            Our Portfolio</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- The "Stewardship" Philosophy Section -->
+        <section class="py-24 bg-surface">
+            <div class="container mx-auto px-8">
+                <div class="asymmetric-grid">
+                    <div class="col-span-12 md:col-span-5 lg:col-span-4">
+                        <h2 class="font-display text-4xl font-bold text-primary leading-none mb-4">Precision Engineering
+                            for Living Systems.</h2>
+                        <div class="w-20 h-1 bg-tertiary-fixed-dim mb-8"></div>
+                        <p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+                            Our sister company's role isn't just about steel and concrete. It’s about creating the
+                            perfect micro-climate. Every beam we place is engineered to support advanced EC ventilation,
+                            ensuring biosecurity and maximum yield for our integrated partners.
+                        </p>
+                        <ul class="space-y-4 font-label text-sm font-semibold text-primary">
+                            <li class="flex items-center gap-3"><span
+                                    class="material-symbols-outlined text-tertiary">check_circle</span> Grade-A
+                                Structural Steel</li>
+                            <li class="flex items-center gap-3"><span
+                                    class="material-symbols-outlined text-tertiary">check_circle</span> Climate Control
+                                Integration</li>
+                            <li class="flex items-center gap-3"><span
+                                    class="material-symbols-outlined text-tertiary">check_circle</span> Biosecure Layout
+                                Design</li>
+                        </ul>
+                    </div>
+                    <div class="col-span-12 md:col-span-7 lg:col-span-7 lg:col-start-6 relative">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="space-y-4 pt-12">
+                                <div class="bg-surface-container-highest p-8 h-64 flex flex-col justify-end">
+                                    <h3 class="font-display text-2xl font-bold mb-2">Ventilation</h3>
+                                    <p class="text-on-surface-variant text-sm">Engineered airflow paths that eliminate
+                                        dead zones.</p>
+                                </div>
+                                <div class="w-full h-80 rounded overflow-hidden"
+                                    data-alt="Close-up detail of high-efficiency industrial ventilation fans installed in a poultry shed. The metal is pristine and polished, showing technical engineering precision. Soft, directional light highlights the curvature of the blades and the structural integrity of the mounting systems. Professional architectural photography style focusing on modern industrial agriculture technology."
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDNNq6rEopiHjW8oBTVrLsDgZ1KF3tuqdMn5Rzxt-3oU-3QH9ZpGmced3V0w6Sw_jgPMpa5umoxPEr9w9IYg-3gpRlGrAOHVcGgrUF7F3SJlyLiDkWzYCLSs0cEejIlp4ZERTSdOKab0L1_ReGmeJ_k9BIrWI_BkCQhsiZCRiLplH3Riwi-YYCLgRQP8S2YLqHwFS2evJhqBKzWR2NbgjZznVpe7hLbW7YE6WxvNlIyPwFApKxh49vTbQ')">
+                                </div>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="w-full h-80 rounded overflow-hidden"
+                                    data-alt="Interior view of a poultry shed during construction, showing the massive structural steel spans and roof trusses. The perspective shows the rhythmic repetition of beams against a clear blue sky before roofing. The focus is on the scale and engineering complexity of the steel structures. Industrial aesthetic with clean lines and high-key lighting."
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZPRNtPrlX_BOYbCKqDQyeJMcxCv88YqekVHK1CZhbvYE47fDETkMUR6qZTvNYeP62i9D15TOmC3DScGqbPlEynHJWqIQtfZ1Vk-clACKMSPkXaXOAfoHUReif9nGdiG3HnQ8GxmljMe7PujXHG45fZM6LVWLguimi-P0_1KO_BFM8nlb0EI5RUQ6Sv5BIdyvftLxvbNQTkv-Nw8iTAhG-ZSeM47GwCguNBKeiHwi5lq8eas-Uky6-DQ')">
+                                </div>
+                                <div class="bg-primary text-white p-8 h-64 flex flex-col justify-end">
+                                    <h3 class="font-display text-2xl font-bold mb-2">Durability</h3>
+                                    <p class="text-white/80 text-sm">Corrosion-resistant materials built for 50+ years
+                                        of operation.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Technical Specs: Bento Grid -->
+        <section class="py-24 bg-surface-container-low">
+            <div class="container mx-auto px-8">
+                <div class="text-center mb-16">
+                    <h2 class="font-display text-4xl font-bold mb-4">Engineering Standards</h2>
+                    <p class="text-on-surface-variant max-w-xl mx-auto">Our facilities aren't just barns; they are
+                        climate-controlled biological assets optimized for growth.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Tech Card 1 -->
+                    <div
+                        class="bg-white p-8 border-b-4 border-primary shadow-sm hover:translate-y-[-4px] transition-transform">
+                        <span class="material-symbols-outlined text-primary text-4xl mb-6">architecture</span>
+                        <h3 class="font-display text-xl font-bold mb-4">Re-fabricated Frameworks</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            We utilize modular, re-fabricated steel structures that reduce on-site construction time by
+                            40% while maintaining higher tolerances than traditional builds.
+                        </p>
+                    </div>
+                    <!-- Tech Card 2 -->
+                    <div
+                        class="bg-white p-8 border-b-4 border-tertiary shadow-sm hover:translate-y-[-4px] transition-transform">
+                        <span class="material-symbols-outlined text-tertiary text-4xl mb-6">air</span>
+                        <h3 class="font-display text-xl font-bold mb-4">EC Systems Sync</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Every structure is built with specific mounting points and apertures for Environmental
+                            Control systems, ensuring seamless integration with Avi Farms tech.
+                        </p>
+                    </div>
+                    <!-- Tech Card 3 -->
+                    <div
+                        class="bg-white p-8 border-b-4 border-primary-container shadow-sm hover:translate-y-[-4px] transition-transform">
+                        <span
+                            class="material-symbols-outlined text-primary-container text-4xl mb-6">shield_with_heart</span>
+                        <h3 class="font-display text-xl font-bold mb-4">Biosecurity Shell</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Sanitary-sealed joints and pest-resistant insulation layers come standard, protecting the
+                            integration model from external environmental risks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Portfolio Gallery: Premium Editorial -->
+        <section class="py-24 bg-surface">
+            <div class="container mx-auto px-8">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+                    <div class="max-w-2xl">
+                        <h2 class="font-display text-5xl font-bold text-primary mb-4">The Infrastructure <br /> of Food
+                            Security.</h2>
+                        <p class="text-on-surface-variant text-lg">A showcase of our most recent industrial-scale
+                            poultry construction projects across the region.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <button
+                            class="p-4 border border-outline-variant hover:bg-surface-container transition-all"><span
+                                class="material-symbols-outlined">arrow_back</span></button>
+                        <button class="p-4 bg-primary text-on-primary hover:bg-primary-container transition-all"><span
+                                class="material-symbols-outlined">arrow_forward</span></button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                    <!-- Project 1 -->
+                    <div class="md:col-span-8 group cursor-pointer">
+                        <div class="relative overflow-hidden h-[500px] mb-6">
+                            <div
+                                class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                            </div>
+                            <div class="w-full h-full scale-100 group-hover:scale-105 transition-transform duration-700"
+                                data-alt="A wide panoramic shot of an finished multi-shed Avi Farms integration site at dusk. The sheds are glowing from internal low-intensity lighting. The perspective shows the perfect alignment of the structures against the rural horizon. High-end architectural photography style, clean, professional, and tranquil. Dominant colors are deep greens, soft whites, and twilight blues."
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD1QKAqtcBHN1lMKws5VhHLtJ-Zyv66T4yNcQPQh5awX66obvxfWuOK16qPQnVCmOwyaxtZMGhiGxh6FsHBUiN4cnJOEe2f_5MKTm3nbaVS8WRlrIB7aVT9vu0Wcoel0gCvo-UARm4-VogHzc2ZlU6O_bhRzav6h0ZOp-HLco-cMiWKt4WRNfqXQONalBF7UJxqjZc-1df8CoZzz3mrPKOUEuffLKFFk4nb3u5D-DkJmEgBN3xXJ6YY7w')">
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span
+                                    class="font-label text-xs font-bold text-tertiary-container uppercase tracking-widest">Completed
+                                    2024</span>
+                                <h4 class="font-display text-2xl font-bold">Harriet Valley Mega-Farm</h4>
+                            </div>
+                            <div
+                                class="bg-secondary-container text-on-secondary-container px-4 py-1 font-label text-xs font-bold">
+                                120,000 Capacity</div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="md:col-span-4 group cursor-pointer flex flex-col justify-between">
+                        <div class="relative overflow-hidden h-[350px] mb-6">
+                            <div class="w-full h-full group-hover:scale-105 transition-transform duration-700"
+                                data-alt="Close-up of industrial steel fabrication for poultry house trusses. The raw metal has a technical sheen, with visible weld points showing industrial craftsmanship. Set in a clean factory environment with bright, diffused lighting. The photo emphasizes engineering precision and material quality."
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9PHHkW9kmmn0m4xkFkDdth35oFmiY6f1TXZUmyHWWNV8FD76MGVwEtOcQcHZnU1YVOIzL3dIjb_bmraQiRvAofaEda_JEa9fW0tYXAteSkr0oYz7RW2uOSka8-t6sMBpj3lQxyGe2N5-MNKjSnz5-GFOfjW9eFEB1X0VfOvgesyfGfsvT-emL3t2hjgggEMIsbeZ9IxL8TwCfX0Ax_rQemTsI-A54dd59VurvFmzKR8140Zhu-K5v2A')">
+                            </div>
+                        </div>
+                        <div>
+                            <span
+                                class="font-label text-xs font-bold text-tertiary-container uppercase tracking-widest">Steel
+                                Fabrication</span>
+                            <h4 class="font-display text-2xl font-bold">Structural Component Hub</h4>
+                            <p class="text-on-surface-variant text-sm mt-2">Specialized parts for internal EC ducting
+                                and automation tracks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section: The Bridge -->
+        <section class="py-24 container mx-auto px-8">
+            <div
+                class="hero-gradient p-12 md:p-20 flex flex-col items-center text-center relative overflow-hidden shadow-xl">
+                <div class="absolute top-0 right-0 p-10 opacity-10">
+                    <span class="material-symbols-outlined text-[200px]"
+                        style="font-variation-settings: 'wght' 200;">architecture</span>
+                </div>
+                <h2 class="font-display text-4xl md:text-5xl font-bold text-white mb-8 max-w-3xl">Ready to build the
+                    future of your farming operation?</h2>
+                <p class="text-white/80 text-xl mb-12 max-w-2xl">Connect with our engineering team to explore how our
+                    structural expertise can optimize your Avi Farms integration.</p>
+                <div class="flex flex-col sm:flex-row gap-6 w-full max-w-md">
+                    <button
+                        class="flex-1 bg-tertiary-fixed-dim text-on-tertiary-fixed px-8 py-5 font-bold hover:scale-105 transition-transform shadow-lg">Start
+                        Project Consult</button>
+                    <button
+                        class="flex-1 border-2 border-white/40 text-white px-8 py-5 font-bold hover:bg-white/10 transition-all">View
+                        Specifications</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-surface-container w-full">
+        <div
+            class="flex flex-col md:flex-row justify-between items-start md:items-center w-full px-8 py-12 gap-8 max-w-screen-2xl mx-auto">
+            <div>
+                <div class="font-headline text-xl font-semibold text-primary mb-2">Avi Farms</div>
+                <p class="text-on-surface-variant font-body text-sm max-w-xs">Industrial stewardship through engineering
+                    precision and biological integration.</p>
+            </div>
+            <div class="flex flex-wrap gap-8">
+                <a class="text-on-surface-variant font-body text-sm hover:text-tertiary transition-colors"
+                    href="#">Privacy Policy</a>
+                <a class="text-on-surface-variant font-body text-sm hover:text-tertiary transition-colors"
+                    href="#">Terms of Service</a>
+                <a class="text-on-surface-variant font-body text-sm hover:text-tertiary transition-colors"
+                    href="#">Biosecurity Standards</a>
+                <a class="text-on-surface-variant font-body text-sm hover:text-tertiary transition-colors" href="#">ISO
+                    Certification</a>
+            </div>
+            <p class="text-on-surface-variant font-body text-sm opacity-60">
+                © 2024 Avi Farms. Built for Industrial Stewardship.
+            </p>
+        </div>
+    </footer>
+    <script>
+        // Smooth reveal interaction for cards
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section > div').forEach(el => {
+                el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+
+</html>
